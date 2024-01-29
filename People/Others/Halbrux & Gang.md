@@ -1,0 +1,3 @@
+- Holder til i [[Prison of the Vacant Eye]]
+- Arbejder sammen med [[Knights of Abendago]], og bruger de folk, som de kidnapper, som slaver.
+- 

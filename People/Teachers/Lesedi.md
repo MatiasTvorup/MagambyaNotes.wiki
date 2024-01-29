@@ -1,0 +1,1 @@
+Er ok med at smide en fire elemental efter sine elever
