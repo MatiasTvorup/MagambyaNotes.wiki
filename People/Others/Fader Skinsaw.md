@@ -1,0 +1,3 @@
+- Undercover navn for [[Norgorber]].
+- Gud for mord og en masse andet bad juju.
+- Bliver tilbedt af [[Knights of Abendago]]

@@ -1,0 +1,6 @@
+- Er en drage
+- Bor i [[Bloodsalt]]
+- Er skadet.
+- Den er ikke levende!!?!
+	- Ikke nogen biologiske processer
+- Der kommer ikke blod ud af sårene, men derimod en giftig væske.

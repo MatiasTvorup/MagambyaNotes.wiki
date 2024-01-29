@@ -1,0 +1,1 @@
+* Er rektor på [[Magambya]]

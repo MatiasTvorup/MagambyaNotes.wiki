@@ -1,0 +1,1 @@
+Pyroman. Kæmpe fan a [[Parkon]]. Prøvede at brænde [[Magambya]] ned.

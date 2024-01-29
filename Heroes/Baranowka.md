@@ -1,0 +1,1 @@
+* Har rejst til [[Magambya]] for at undervise.

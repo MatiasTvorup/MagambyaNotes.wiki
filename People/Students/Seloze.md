@@ -1,0 +1,3 @@
+* Kærester med [[Fardrik]]. 
+* Er tiefling. 
+* Kommer langtvæk fra. Hans forældre var meget magtfulde. Og ville have mere magt. Hans forældre lavede en pagt med en dæmon, og brugte Seloze som betaling. Betaling skulle egentlig være deres datter, men Seloze er en dreng, så derfor virkede kontrakten med dæmonen ikke. [[Seloze]] stak derfor af hjemmefra. Har strugglet meget ude i den store verden, hvorefter han endte hos [[Magambya]], og bestemte sig for at han ikke ville løbe længere.

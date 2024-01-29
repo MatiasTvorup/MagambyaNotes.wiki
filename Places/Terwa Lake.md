@@ -1,0 +1,1 @@
+* Laver "Død mands ånde". En giftig gas, som kommer fra søen. Årsagen til [[Bloodsalt]] er blevet forladt.
