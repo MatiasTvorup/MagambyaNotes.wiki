@@ -317,3 +317,9 @@
 - Vi slås.
 - Vi vinder.
 - Vi befrier fangerne.
+- Vi stjæler [[People/Others/Abjal Kimon|Abjal Kimon]]'s hoved.
+	- Resten af [[People/Others/Knights of Abendago|Knights of Abendago]] stikker af.
+- [[Jula]] bliver et cool sted igen.
+- Vores studerende har lært en masse om [[Places/Bloodsalt|Bloodsalt]], og vi har ikke.
+- Vi videresender brevene mellem [[Koride Ulawa]] og [[People/Others/Abjal Kimon|Abjal Kimon]] til The Big Guys på [[Places/Magambya|Magambya]].
+	- Der sker ikke noget, da hun claimer plausible deniability.
